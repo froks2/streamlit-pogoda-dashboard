@@ -80,8 +80,7 @@ Aplikacja zawiera wymagane elementy projektu:
 .
 ├── app.py
 ├── requirements.txt
-├── README.md
-└── .gitignore
+└──README.md 
 ```
 
 ## Autor
