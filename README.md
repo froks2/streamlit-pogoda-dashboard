@@ -1,4 +1,4 @@
-# Dashboard pogody w polskich miastach — Streamlit
+# Dashboard pogody w polskich miastach - Streamlit
 
 ## Opis projektu
 
@@ -69,63 +69,10 @@ Aplikacja zawiera wymagane elementy projektu:
   - zakładki,
   - tabele,
 - możliwość pobrania przefiltrowanych danych jako CSV.
-
-## Jak uruchomić lokalnie
-
-Najpierw sklonuj repozytorium:
-
-```bash
-git clone LINK_DO_TWOJEGO_REPO
-cd NAZWA_REPO
-```
-
-Utwórz środowisko wirtualne:
-
-```bash
-python -m venv .venv
-```
-
-Aktywuj środowisko:
-
-Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-macOS / Linux:
-
-```bash
-source .venv/bin/activate
-```
-
-Zainstaluj zależności:
-
-```bash
-pip install -r requirements.txt
-```
-
-Uruchom aplikację:
-
-```bash
-streamlit run app.py
-```
-
-## Deployment
-
-Aplikacja może zostać wdrożona przez Streamlit Community Cloud:
-
-1. wrzuć kod na publiczne repozytorium GitHub,
-2. wejdź na https://share.streamlit.io,
-3. zaloguj się przez GitHub,
-4. kliknij **New app**,
-5. wybierz repozytorium, branch `main` i plik `app.py`,
-6. kliknij **Deploy**.
-
-Po wdrożeniu wklej tutaj link do aplikacji:
+  
 
 **Link do aplikacji:**  
-`TU_WKLEJ_LINK_DO_STREAMLIT_APP`
+`https://app-pogoda-dashboard-jsurne8q3huvgfucof5u3b.streamlit.app/`
 
 ## Struktura projektu
 
@@ -140,3 +87,4 @@ Po wdrożeniu wklej tutaj link do aplikacji:
 ## Autor
 
 Kacper Kossakowski
+160614
